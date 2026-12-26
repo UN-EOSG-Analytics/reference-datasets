@@ -3,7 +3,7 @@ name = "un-reference-datasets"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.14"
 dependencies = [
     "beautifulsoup4>=4.14.3",
     "black>=25.9.0",
@@ -15,3 +15,7 @@ dependencies = [
     "python-dotenv>=1.1.1",
     "requests>=2.32.5",
 ]
+
+[tool.uv]
+required-version = ">=0.13.4"
+exclude-newer = "7 days"
